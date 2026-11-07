@@ -3,14 +3,18 @@ using namespace std;
 
 int main() {
     int n;
-    cout << "Enter a number = ";
+    cout << "Enter a positive number = ";
     cin >> n;
 
+    if(n>=1) {
     for(int i = 0 ; i<n; i++) {
         for(int j = i+1; j>=1 ; j--) {
             cout << j << " ";
         }
         cout << endl;
     }
+} else {
+    cout << "Please enter a positive number."  << endl;
+}
     return 0;
 }
