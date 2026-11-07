@@ -3,9 +3,10 @@ using namespace std;
 
 int main() {
     int n;
-cout << "Enter a number = ";
+cout << "Enter a positive number = ";
 cin >> n;
 
+if(n >= 0) {
 int num = 1;
 for(int i = 0 ; i<n; i++) {
     for(int j =0; j<(i+1); j++) {
@@ -13,6 +14,9 @@ for(int i = 0 ; i<n; i++) {
         num++;
     }
     cout << endl;
+}
+} else { 
+    cout << "Please enter a positive number." << endl;
 }
 return 0;
 }
