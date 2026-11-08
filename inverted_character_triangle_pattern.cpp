@@ -15,7 +15,7 @@ int main() {
             }
             // number of characters
             for(int j = 0 ; j<n-i ; j++) {
-                cout << (char)(ch+i);  //what to print ;
+                cout << (char)(ch+i);  //what to print 
             }
             cout << endl;
         }
